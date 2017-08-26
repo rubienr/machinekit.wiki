@@ -1,5 +1,7 @@
 # WHB04B-6 driver implementation notes 
 
+`~/machinekit/src$ make ../bin/xhc-whb04b-6 && ../bin/xhc-whb04b-6`
+
 Output of **xhc-whb04b-6** prototype implementation (src/hal/user_comps/xhc-whb04b-6.cc):
 
 ```
