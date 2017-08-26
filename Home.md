@@ -134,3 +134,9 @@
 04 9C 00 00 1C 16 01 0C  delta +28 => | 04 | 9C |            |            |  Lead (    ) |     C (    ) |   1 | 0C |
 04 E1 00 00 1C 16 00 00  delta +28 => | 04 | E1 |            |            |  Lead (    ) |     C (    ) |   0 | 00 |
 ```
+
+### Issues
+[libgcc_s.so.1 must be installed for pthread_cancel to work](https://groups.google.com/forum/#!msg/machinekit/OvxRsCF3auI/DPNW_fc4BQAJ)
+
+### Notes
+[XHC-HB04 wireless MPG pendant LinuxCNC HAL module](http://wiki.linuxcnc.org/cgi-bin/wiki.pl?Using_A_XHC-HB04_Wireless_MPG_Pendant)
