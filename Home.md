@@ -12,9 +12,10 @@
 ~$ machinekit -k <your:config.ini>
 ```
 
-* Output of **xhc-whb04b-6** [prototype](https://github.com/rubienr/machinekit/blob/feature-xhc-whb04b-6/src/hal/user_comps/xhc-whb04b-6.cc) implementation (src/hal/user_comps/xhc-whb04b-6.cc):
+## Output of **xhc-whb04b-6** [prototype](https://github.com/rubienr/machinekit/blob/feature-xhc-whb04b-6/src/hal/user_comps/xhc-whb04b-6.cc) implementation (src/hal/user_comps/xhc-whb04b-6.cc):
 
-    * **Key press**
+* **Key press**
+
 ```
 04 1F 01 00 0D 11 00 0D  delta +13 => | 04 | 1F |      RESET |            | 0.001 (  2%) |     X (    ) |   0 | 0D |
 04 75 00 00 0D 11 00 04  delta +13 => | 04 | 75 |            |            | 0.001 (  2%) |     X (    ) |   0 | 04 |
@@ -50,7 +51,7 @@
 04 73 00 00 0D 11 00 00  delta +13 => | 04 | 73 |            |            | 0.001 (  2%) |     X (    ) |   0 | 00 |
 ```
 
-    * **Key press + Fn modifier**
+* **Key press + Fn modifier**
 
 ```
 04 7E 0C 00 0D 11 00 00  delta +13 => | 04 | 7E |         Fn |            | 0.001 (  2%) |     X (    ) |   0 | 00 |
@@ -84,11 +85,10 @@
 04 94 0C 00 0D 11 00 18  delta +13 => | 04 | 94 |         Fn |            | 0.001 (  2%) |     X (    ) |   0 | 18 |
 04 EE 0C 0F 0D 11 00 00  delta +13 => | 04 | EE |         Fn | Continuous | 0.001 (  2%) |     X (    ) |   0 | 00 |
 04 1E 0C 00 0D 11 00 00  delta +13 => | 04 | 1E |         Fn |            | 0.001 (  2%) |     X (    ) |   0 | 00 |
-04 77 00 00 0D 11 00 04  delta +13 => | 04 | 77 |            |            | 0.001 (  2%) |     X (    ) |   0 | 
-04 |
+04 77 00 00 0D 11 00 04  delta +13 => | 04 | 77 |            |            | 0.001 (  2%) |     X (    ) |   0 | 04 |
 ```
 
-    * **Axis** twist button 
+* **Axis** twist button 
 
 ```
 04 00 00 00 0D 06 00 00  delta +13 => | 04 | 00 |            |            | 0.001 (  2%) |   OFF (    ) |   0 | 00 |
@@ -100,7 +100,7 @@
 04 6A 00 00 0D 16 00 08  delta +13 => | 04 | 6A |            |            | 0.001 (  2%) |     C (    ) |   0 | 08 |
 ```
 
-** **Feed** twist button 
+* **Feed** twist button 
 
 ```
 04 6A 00 00 0D 16 00 08  delta +13 => | 04 | 6A |            |            | 0.001 (  2%) |     C (    ) |   0 | 08 |
@@ -111,7 +111,7 @@
 04 05 00 00 1B 16 00 04  delta +27 => | 04 | 05 |            |            |       (100%) |     C (    ) |   0 | 04 |
 ```
 
-    * **Jog Dial** 
+* **Jog Dial** 
 
 ```
 04 4B 00 00 1C 16 00 08  delta +28 => | 04 | 4B |            |            |  Lead (    ) |     C (    ) |   0 | 08 |
