@@ -12,7 +12,7 @@
 ~$ machinekit -k <your:config.ini>
 ```
 
-## Output of **xhc-whb04b-6** [prototype](https://github.com/rubienr/machinekit/blob/feature-xhc-whb04b-6/src/hal/user_comps/xhc-whb04b-6.cc) implementation (src/hal/user_comps/xhc-whb04b-6.cc):
+### Output of **xhc-whb04b-6** [prototype](https://github.com/rubienr/machinekit/blob/feature-xhc-whb04b-6/src/hal/user_comps/xhc-whb04b-6.cc) implementation (src/hal/user_comps/xhc-whb04b-6.cc):
 
 * **Key press**
 
