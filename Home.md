@@ -3,6 +3,7 @@
 * [feature-xhc-whb04b-6 feature branch](https://github.com/rubienr/machinekit/tree/feature-xhc-whb04b-6/)
 
 * compile & run
+
 `~/machinekit/src$ make ../bin/xhc-whb04b-6 && ../bin/xhc-whb04b-6`
 
 * start machinekit
