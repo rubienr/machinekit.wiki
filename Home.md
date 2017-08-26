@@ -1,4 +1,4 @@
-# WHB04B-6 driver draft implementation notes 
+# WHB04B-6 driver implementation notes 
 
 Output of xhc-whb04b-6 prototype implementation (src/hal/user_comps/xhc-whb04b-6.cc):
 
