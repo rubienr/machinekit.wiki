@@ -1,8 +1,17 @@
 # WHB04B-6 driver implementation notes 
 
+* [feature-xhc-whb04b-6 feature branch](https://github.com/rubienr/machinekit/tree/feature-xhc-whb04b-6/)
+
+* compile & run
 `~/machinekit/src$ make ../bin/xhc-whb04b-6 && ../bin/xhc-whb04b-6`
 
-Output of **xhc-whb04b-6** prototype implementation (src/hal/user_comps/xhc-whb04b-6.cc):
+* start machinekit
+```
+~$ source scripts/rip_environment
+~$ machinekit -k <your:config.ini>
+```
+
+* Output of **xhc-whb04b-6** [prototype](https://github.com/rubienr/machinekit/blob/feature-xhc-whb04b-6/src/hal/user_comps/xhc-whb04b-6.cc) implementation (src/hal/user_comps/xhc-whb04b-6.cc):
 
 ```
 04 1F 01 00 0D 11 00 0D  delta +13 => | 04 | 1F |      RESET |            | 0.001 (  2%) |     X (    ) |   0 | 0D |
