@@ -1,6 +1,6 @@
 # WHB04B-6 driver implementation notes 
 
-Output of xhc-whb04b-6 prototype implementation (src/hal/user_comps/xhc-whb04b-6.cc):
+Output of **xhc-whb04b-6** prototype implementation (src/hal/user_comps/xhc-whb04b-6.cc):
 
 ```
 04 1F 01 00 0D 11 00 0D  delta +13 => | 04 | 1F |      RESET |            | 0.001 (  2%) |     X (    ) |   0 | 0D |
